@@ -2,7 +2,7 @@
 
 Estudio el cicle formatiu de grau superior d’**Administració de Sistemes Informàtics en Xarxa (ASIX)** i m’interessen especialment l’**administració de sistemes**, les **xarxes** i l’**automatització de tasques**.
 
-Quan jugo en línia, m’adono de seguida si la connexió falla. Ara que estudio xarxes, m’agrada investigar què passa entre el meu ordinador i el servidor i aprendre a localitzar l’origen del problema.
+
 
 El meu objectiu és **treballar com a administrador de sistemes i xarxes**. Vull aprendre a mantenir els servidors d’una empresa, resoldre incidències de connexió i recuperar dades quan hi ha una avaria.
 
